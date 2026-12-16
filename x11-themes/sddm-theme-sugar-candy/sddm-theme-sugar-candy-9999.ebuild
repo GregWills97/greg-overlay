@@ -13,7 +13,7 @@ LICENSE="GPL-3"
 SLOT="0"
 IUSE=""
 
-RDEPEND="x11-misc/sddm
+RDEPEND="gui-apps/sddm
 		 dev-qt/qt5compat[qml]
 		 dev-qt/qtgraphicaleffects
 		 dev-qt/qtquickcontrols2
