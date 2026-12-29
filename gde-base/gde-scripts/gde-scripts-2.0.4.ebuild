@@ -22,6 +22,7 @@ S=${WORKDIR}/${P}
 src_install() {
     #Install scripts
     dobin gde-*
+    dobin statusbar/gde-*
 
     #Install documentaton
     dodoc README.md
