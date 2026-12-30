@@ -55,6 +55,7 @@ RDEPEND="
 	sys-process/btop
 	www-client/brave-browser
 	x11-apps/mesa-progs
+	>=x11-misc/dmenu-${PV}
 	x11-misc/dunst
 	x11-misc/pcmanfm
 	>=x11-terms/st-${PV}
@@ -84,7 +85,6 @@ RDEPEND="
 		x11-apps/xsetroot
 		x11-base/xorg-drivers
 		x11-base/xorg-server
-		>=x11-misc/dmenu-${PV}
 		>=x11-misc/dwmblocks-${PV}
 		x11-misc/nitrogen
 		x11-misc/picom
