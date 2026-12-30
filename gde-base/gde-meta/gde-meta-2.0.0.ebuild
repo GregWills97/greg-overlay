@@ -73,7 +73,6 @@ RDEPEND="
 		>=gui-apps/someblocks-${PV}
 		gui-apps/swaybg
 		gui-apps/wlr-randr
-		gui-libs/xdg-desktop-portal
 		gui-libs/xdg-desktop-portal-wlr
 		>=gui-wm/dwl-${PV}
 		media-video/pipewire
