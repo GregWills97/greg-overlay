@@ -10,7 +10,7 @@ SRC_URI=""
 LICENSE="metapackage"
 SLOT="0"
 KEYWORDS="amd64"
-IUSE="bluetooth elogind pulseaudio systemd"
+IUSE="bluetooth elogind pulseaudio systemd wayland"
 
 REQUIRED_USE="
 	^^ ( elogind systemd )
